@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>AI Edu Copilot — Frontend</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="topbar">
+    <h1>AI Edu Copilot</h1>
+    <p class="muted">Demo frontend — Smart AI education planner</p>
+  </header>
+
+  <main class="container">
+    <section class="card">
+      <h2>1. Diagnostic (sample)</h2>
+      <p>Run a quick diagnostic to get a sample mastery & learning-style response.</p>
+      <div class="row">
+        <button id="btnDiag" class="btn">Run Diagnostic</button>
+        <button id="btnDiagCustom" class="btn alt">Run Diagnostic (custom)</button>
+      </div>
+      <pre id="diagOut" class="output">No diagnostic run yet.</pre>
+    </section>
+
+    <section class="card">
+      <h2>2. Generate 30-day Plan</h2>
+      <p>Generate a personalized 30-day plan from the profile (sample profile used below).</p>
+      <div class="row">
+        <button id="btnGen" class="btn primary">Generate Plan</button>
+        <button id="btnClear" class="btn">Clear Plan</button>
+      </div>
+
+      <div id="planGrid" class="plan-grid">
+        <!-- cards added here dynamically -->
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>3. Simulate daily update</h2>
+      <p>Submit a `skill` + `score` to get adaptive action from backend (`/update-plan`).</p>
+
+      <form id="updateForm" class="form-inline">
+        <label for="skillInput">Skill</label>
+        <input id="skillInput" type="text" placeholder="e.g., chain_rule" required />
+        <label for="scoreInput">Score (0-1)</label>
+        <input id="scoreInput" type="number" step="0.01" min="0" max="1" value="0.6" required />
+        <button type="submit" class="btn small">Submit</button>
+      </form>
+
+      <pre id="updateOut" class="output">No update submitted yet.</pre>
+    </section>
+
+    <footer class="muted small">If fetch fails, ensure backend is running: <code>cd backend && npm start</code></footer>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

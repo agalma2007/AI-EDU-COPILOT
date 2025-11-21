@@ -1,0 +1,10 @@
+{
+  "skills": [
+    { "id": "limits", "name": "Limits", "prerequisites": [] },
+    { "id": "continuity", "name": "Continuity", "prerequisites": ["limits"] },
+    { "id": "power_rule", "name": "Power Rule", "prerequisites": ["limits"] },
+    { "id": "chain_rule", "name": "Chain Rule", "prerequisites": ["power_rule"] },
+    { "id": "implicit_diff", "name": "Implicit Differentiation", "prerequisites": ["chain_rule"] },
+    { "id": "integrals", "name": "Integrals", "prerequisites": ["power_rule"] }
+  ]
+}

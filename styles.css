@@ -1,0 +1,100 @@
+:root{
+  --bg: #f7f9fb;
+  --card: #ffffff;
+  --muted: #6b7280;
+  --accent: #2563eb;
+  --accent-2: #059669;
+  --shadow: 0 6px 20px rgba(16,24,40,0.06);
+  --radius: 12px;
+  --maxwidth: 1100px;
+}
+
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  background:var(--bg);
+  color:#111827;
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.45;
+}
+
+.topbar{
+  padding:28px 20px;
+  text-align:center;
+  background:linear-gradient(90deg, rgba(37,99,235,0.06), rgba(5,150,105,0.03));
+  border-bottom:1px solid rgba(0,0,0,0.03);
+}
+.topbar h1{margin:0;font-size:26px}
+.muted{color:var(--muted);margin-top:6px}
+.small{font-size:13px}
+
+.container{
+  max-width:var(--maxwidth);
+  margin:26px auto;
+  padding:0 18px 80px;
+}
+
+/* Card */
+.card{
+  background:var(--card);
+  padding:18px;
+  border-radius:var(--radius);
+  box-shadow:var(--shadow);
+  margin-bottom:18px;
+}
+
+/* Buttons */
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.btn{
+  background:#fff;
+  border:1px solid #e6e9ef;
+  color:#111827;
+  padding:9px 12px;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:600;
+  transition:all .12s ease;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 6px 18px rgba(16,24,40,0.06)}
+.btn.primary{background:linear-gradient(90deg,var(--accent),#1e40af); color:#fff; border:none}
+.btn.alt{background:linear-gradient(90deg,#fff,#f8fafc); border:1px solid #dbeafe}
+.btn.small{padding:6px 8px;font-size:13px}
+
+/* output */
+.output{
+  white-space:pre-wrap;
+  background:#0f172a0f;
+  padding:12px;border-radius:8px;margin-top:12px;color:#0f172a;
+  border:1px dashed #e6eef8;
+}
+
+/* plan grid */
+.plan-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(240px,1fr));
+  gap:12px;
+  margin-top:12px;
+}
+.plan-card{
+  background:linear-gradient(180deg,#fff,#fbfdff);
+  border-radius:10px;padding:12px;border:1px solid #eef3ff;
+}
+.plan-card h4{margin:0 0 6px 0;font-size:15px}
+.badge{display:inline-block;padding:4px 8px;background:#eef2ff;color:#1e3a8a;border-radius:999px;font-size:12px;margin-right:6px}
+
+/* small form */
+.form-inline{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.form-inline label{font-size:13px;color:var(--muted)}
+.form-inline input[type="text"],
+.form-inline input[type="number"]{
+  padding:8px;border-radius:8px;border:1px solid #e6e9ef;min-width:120px;
+}
+
+/* responsive */
+@media (max-width:640px){
+  .topbar{padding:18px}
+  .container{padding:0 12px}
+}
